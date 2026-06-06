@@ -1,0 +1,11 @@
+{
+  "name": "voice-agents-ui",
+  "version": "1.0.0",
+  "description": "Pavilion CRM UI - dev server configuration",
+  "scripts": {
+    "dev": "vite ui"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
